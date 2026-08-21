@@ -1,4 +1,4 @@
-Hello everyone, I’m @rmartinezmaldonado. Having completed my BS in Computer Science at CU Boulder, I'm currently pursuing my second and final year of my Master's at CU Boulder. I'm currently specializing in cybersecurity, so I have experience in the following on a graduate level:
+Hello everyone, my name is Rodolfo Martinez-Maldonado (also go by Rudy). Having completed my BS in Computer Science at CU Boulder, I'm currently pursuing my second and final year of my Master's at CU Boulder. I'm currently specializing in cybersecurity, so I have experience in the following on a graduate level:
 - Linux System Administration
 - Ethical Hacking
 - Malware Reverse Engineering
